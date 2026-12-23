@@ -37,3 +37,7 @@ resume
 │   └── index.html # HTML template
 └── www            # output directory
 ```
+
+## Credits
+
+`Cargo.toml` names Casey Rodarmor as the original author of this code.
